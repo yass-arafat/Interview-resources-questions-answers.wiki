@@ -1,0 +1,9 @@
+- What do you understand about the word Reliability, Maintainability, Scalability
+- What is Data-Intensive and Compute-Intensive Applications
+- We know Redis is a datastores, can it work as message queue
+- Did you heard about Apache Kafka? It's a message queue with Database which provides durability gurantess
+- Memcached (Application Managed Caching Layer)
+- ElasticSearch or Solr (full-text search server)
+- it is normally the application code’s responsibility to keep those caches and indexes in sync with the main database.
+- Design a Architecture that uses this components.. cache, indexed search, message queue.
+- Memcached vs Redis (https://stackoverflow.com/questions/10558465/memcached-vs-redis)
