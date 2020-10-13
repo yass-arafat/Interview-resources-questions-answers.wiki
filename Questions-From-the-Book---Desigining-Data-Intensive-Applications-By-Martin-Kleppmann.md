@@ -7,3 +7,4 @@
 - it is normally the application code’s responsibility to keep those caches and indexes in sync with the main database.
 - Design a Architecture that uses this components.. cache, indexed search, message queue.
 - Memcached vs Redis (https://stackoverflow.com/questions/10558465/memcached-vs-redis)
+- Have you ever heard of Chaos Engineering? 
